@@ -16,7 +16,7 @@ To enter the virtual environement:
 To exit the virtual environment, run `deactivate`.
 
 ## Install Tools
-First, enter the virtual environment, then run `pip install requirements.txt`.
+First, enter the virtual environment, then run `pip install -r requirements.txt`.
 
 You are now ready to roll!
 
