@@ -5,7 +5,10 @@ To set up the project, you will have to install Django and Django REST.
 To do this you will probably want to create a _Python Virtual Environment_.
 
 ## Prerequisites
-If building on _Windows_, makes sure to update the _PATH Environment Variable_. This is usually an option in the installer.
+The following tools are expected to be installed on the hosting machine.
+
+If building on _Windows_, makes sure to update the _PATH Environment Variable_.
+This is usually an option in the installer.
 
 * Python 3.8.1
 * Node.js
