@@ -46,7 +46,7 @@ There are several scripts in the root-folder of the project. This chapter descri
 This script starts the Django server.
 
 ## pack
-This script packs the frontend using _webpack_. This process combines all dependencies and compiles them to a single file.
+This script packs the frontend using _webpack_. This process combines all dependencies and compiles them to a single file. Whenever the frontend has been updated, this scripts must be run. Note that there is no need to stop the server whilst doing this.
 
 ## migrate
 This script migrates all current Django-models into actual databases. This effectively runs `makemigrations` and `migrate`. See [documentation](https://docs.djangoproject.com/en/3.0/topics/migrations/).
