@@ -4,6 +4,12 @@ Welcome to the Mycroft wiki!
 To set up the project, you will have to install Django and Django REST.
 To do this you will probably want to create a _Python Virtual Environment_.
 
+## Prerequisites
+If building on _Windows_, makes sure to update the _PATH Environment Variable_. This is usually an option in the installer.
+
+* Python 3.8.1
+* Node.js
+
 ## Create Virtual Environment
 Run `python -m venv venv` in the root-folder of the project.
 
@@ -16,6 +22,7 @@ To enter the virtual environement:
 To exit the virtual environment, run `deactivate`.
 
 ## Install Tools
+
 First, enter the virtual environment, then run `pip install -r requirements.txt`.
 
 You are now ready to roll!
