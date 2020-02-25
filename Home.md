@@ -21,7 +21,8 @@ Run `python -m venv venv` in the root-folder of the project to create a folder c
 ## Activate Virtual Environment
 Still in the root folder, to enter the virtual environement:
 * run `source venv/bin/activate` on **Linux**
-* run `"venv/Scripts/activate.bat"` on **Windows**
+* run `"venv/Scripts/activate.bat"` on **Windows cmd**
+* run `./venv/Scripts/activate.ps1` on **Windows Powershell**
 
 ## Deactivate Virtual Environment
 To exit the virtual environment, run `deactivate`.
