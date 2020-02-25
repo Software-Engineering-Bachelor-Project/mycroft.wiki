@@ -13,15 +13,17 @@ This is usually an option in the installer.
 * Python 3.8.1
 * Node.js
 
-## Create Virtual Environment
-Run `python -m venv venv` in the root-folder of the project.
+Note: If you can't run python from the terminal and you have already added the path. Move the path for python in Environment Variable, to the top. This will prioritize this path over the ones below.
 
-## Enter Virtual Environment
-To enter the virtual environement:
+## Create Virtual Environment
+Run `python -m venv venv` in the root-folder of the project to create a folder called venv.
+
+## Activate Virtual Environment
+Still in the root folder, to enter the virtual environement:
 * run `source venv/bin/activate` on **Linux**
 * run `"venv/Scripts/activate.bat"` on **Windows**
 
-## Exit Virtual Environment
+## Deactivate Virtual Environment
 To exit the virtual environment, run `deactivate`.
 
 ## Install Tools
@@ -41,6 +43,7 @@ Backend interfaces should be implemented in different Django apps, not frontend.
 
 # Operations
 There are several scripts in the root-folder of the project. This chapter describes what they do.
+To run these operations you must first enter the virtual environment as described above. 
 
 ## run
 This script starts the Django server.
