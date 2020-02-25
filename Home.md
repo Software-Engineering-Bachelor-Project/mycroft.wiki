@@ -16,7 +16,7 @@ This is usually an option in the installer.
 ## Create Virtual Environment
 Run `python -m venv venv` in the root-folder of the project.
 
-## Exit Virtual Environment
+## Enter Virtual Environment
 To enter the virtual environement:
 * run `source venv/bin/activate` on **Linux**
 * run `"venv/Scripts/activate.bat"` on **Windows**
