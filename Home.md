@@ -46,6 +46,8 @@ Backend interfaces should be implemented in different Django apps, not frontend.
 There are several scripts in the root-folder of the project. This chapter describes what they do.
 To run these operations you must first enter the virtual environment as described above. 
 
+Note: To run scripts in Windows Powershell you write: ./filename
+
 ## run
 This script starts the Django server.
 
