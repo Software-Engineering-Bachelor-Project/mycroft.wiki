@@ -15,6 +15,11 @@ This is usually an option in the installer.
 
 Note: If you can't run python from the terminal and you have already added the path. Move the path for python in Environment Variable, to the top. This will prioritize this path over the ones below.
 
+To make sure everything is installed, run:
+* `python --version`
+* `npm -v`
+* `node -v`
+
 ## Create Virtual Environment
 Run `python -m venv venv` in the root-folder of the project to create a folder called venv.
 
