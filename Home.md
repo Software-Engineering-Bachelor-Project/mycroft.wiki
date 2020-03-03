@@ -19,17 +19,17 @@ Note: If you can't run python from the terminal and you have already added the p
 Run `python -m venv venv` in the root-folder of the project to create a folder called venv.
 
 ## Activate Virtual Environment
-Still in the root folder, to enter the virtual environement:
+Still in the root folder, to activate the virtual environement:
 * run `source venv/bin/activate` on **Linux**
 * run `"venv/Scripts/activate.bat"` on **Windows cmd**
 * run `./venv/Scripts/activate.ps1` on **Windows Powershell**
 
 ## Deactivate Virtual Environment
-To exit the virtual environment, run `deactivate`.
+To deactivate the virtual environment, run `deactivate`.
 
 ## Install Tools
 
-First, enter the virtual environment, then run `pip install -r requirements.txt`.
+First, activate the virtual environment, then run `pip install -r requirements.txt`.
 
 You are now ready to roll!
 
@@ -44,7 +44,7 @@ Backend interfaces should be implemented in different Django apps, not frontend.
 
 # Operations
 There are several scripts in the root-folder of the project. This chapter describes what they do.
-To run these operations you must first enter the virtual environment as described above. 
+To run these operations you must first activate the virtual environment as described above. 
 
 Note: To run scripts in Windows Powershell you write: ./filename
 
