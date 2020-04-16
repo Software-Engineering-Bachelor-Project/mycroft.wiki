@@ -61,3 +61,7 @@ This script packs the frontend using _webpack_. This process combines all depend
 
 ## migrate
 This script migrates all current Django-models into actual databases. This effectively runs `makemigrations` and `migrate`. See [documentation](https://docs.djangoproject.com/en/3.0/topics/migrations/).
+
+## setentryfolder \<absolute path\>
+This script sets the entry folder which means that it loads the folder, all its subfolders and relevant files to the database so they can be used in the application.
+The script takes the absolute path to entry folder as an argument.
