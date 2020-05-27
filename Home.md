@@ -66,5 +66,9 @@ This script migrates all current Django-models into actual databases. This effec
 This script sets the entry folder which means that it loads the folder, all its subfolders and relevant files to the database so they can be used in the application.
 The script takes the absolute path to entry folder as an argument.
 
-## genfakemetadata
-TODO
+## genfakemetadata.py [rootDir] [latitude] [longitude] [radius] [minStartTime] [maxEndTime]
+This script creates fake metadata for all clips in the given folder.
+
+Example of usage:
+
+`python genfakemetadata.py "C:\Users\name\Desktop\my_videos" "58.4106639" "15.6198244" "1000" "2020-05-27 12:00:00" "2020-05-28 02:00:00"`
